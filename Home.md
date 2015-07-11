@@ -5,3 +5,7 @@ but what it is as content. so instead of using b tag as example we use strong in
 
 The main idea of the semantic html to let the machine, seo, or the browser to parse  correctly and not the idea to let a human understand the tags but the machine to be well structured.
 
+an unsemantic html is the <font> table old tags <b> <i>
+a half semantic html is the <div id=header, footer and so on>
+
+a sematic html is using the <header>, footer aside section artile nav and so on.
