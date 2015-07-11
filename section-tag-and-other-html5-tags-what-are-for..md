@@ -16,3 +16,8 @@
 				<p>&copy;copyright 2013, Business Company, Inc. All rights reserved.</p>
 			</footer>
 ```
+
+Older versions of Internet Explorer don’t allow you to apply CSS styles to elements that it doesn’t recognize, which include all of the HTML5 sectioning elements that we’ve been talking about. In this lesson, we’ll learn a very quick workaround so that our styles will still work in older versions of IE.
+
+html5shiv.js is the solution I forked on github.
+
