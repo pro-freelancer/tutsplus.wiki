@@ -55,4 +55,65 @@ One of the most common uses of media queries involves changing the layout and po
         width: 100%;
     }
 }
+
+@media (max-width: 500px) {
+    body {
+        padding: 0 5px;
+    }
+    dt {
+        width: 30px;
+        height: 30px;
+        font-size: 26px;
+        line-height: 30px;
+    }
+    dd {
+        margin-left: 45px;
+    }
+    .main-menu {
+        position: fixed;
+        top: 0;
+        left: 0;
+        background-color: #999;
+        width: 200px;
+        border: none;
+        margin: 0;
+        margin-bottom: 0;
+        padding: 10px;
+        height: 100%;
+        margin-left: -100%;
+        transition: .5s margin-left ease;
+    }
+    body.active .main-menu {
+        margin-left: 0;
+    }
+    .main-menu ul {
+        margin: 0;
+        margin-top: 20px;
+    }
+    .main-menu ul li {
+        float: none;
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+    .main-menu ul li a {
+        color: #fff;
+    }
+    .main-menu ul li a.active {
+        color: #000;
+    }
+    nav.small-menu {
+        display: block;
+        background-color: #777;
+        color: white;
+        width: 100%;
+        box-sizing: content-box;
+        padding: 10px 5px;
+        position: relative;
+        left: -5px;
+        text-align: right;
+    }
+    .nav-activate {
+        cursor: pointer;
+    }
+}
 ```
