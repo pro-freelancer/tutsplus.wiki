@@ -117,3 +117,50 @@ One of the most common uses of media queries involves changing the layout and po
     }
 }
 ```
+
+#Resolution Features
+With the proliferation of high-resolution devices, web designers are faced with a new challenge in trying to get their content to look good across all devices. In this lesson you'll learn how to use resolution-based media features to approach this challenge.
+
+```
+ .display {
+    background-color: green;
+    color: #fff;
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 30px;
+    text-align: center;
+    width: 400px;
+    height: 200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+.portrait,
+.landscape {
+    line-height: 200px;
+}
+.portrait {
+    display: none;
+}
+/*@media (orientation: portrait) {
+    .landscape {
+        display: none;
+    }
+    .portrait {
+        display: block;
+    }
+    .display {
+        background-color: blue;
+    }
+}*/
+
+@media (max-aspect-ratio: 1/1) {
+    .landscape {
+        display: none;
+    }
+    .portrait {
+        display: block;
+    }
+    .display {
+        background-color: blue;
+    }
+}
+```
