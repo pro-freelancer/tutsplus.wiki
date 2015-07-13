@@ -35,6 +35,11 @@ As we discovered in the previous lesson, you can use media queries to specify wh
 One of the most common uses of media queries involves changing the layout and positioning of content based on browser width. In this lesson you’ll learn how to use media queries to achieve this.
 
 ```
+.main-content {
+    box-sizing: border-box; // will make the final box to 600px even there is a padding-right 20px.
+    width: 600px;
+    padding-right: 20px;
+}
 @media (max-width: 960px) {
     .container {
         background-color: red;
