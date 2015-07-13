@@ -164,3 +164,20 @@ With the proliferation of high-resolution devices, web designers are faced with 
     }
 }
 ```
+#future of media queries.
+
+```
+@media (light-level: dim | normal | washed) {}
+
+@media (update-frequency: none | slow | normal) { }
+
+@media (overflow-block: none | scroll | optional-paged | paged) { }
+
+@media (overflow-inline: none | scroll) { }
+
+@media (pointer: none | coarse | fine) { }
+
+@media (hover: none | on-demand | hover) { }
+
+@media (scripting: none | initial-only | enabled) { }
+```
