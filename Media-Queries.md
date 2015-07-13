@@ -15,3 +15,18 @@ Have you ever tried to print out a web page, only to discover that the page is e
 
 
 ```
+
+#HTML and CSS Media Queries
+Media queries can be defined in your HTML or your CSS documents. In this lesson you'll learn the basic syntax for media queries in both formats.
+
+```
+@import url("resets.css");
+@import url("print.css") print;
+```
+
+#Introduction to Media Types
+As we discovered in the previous lesson, you can use media queries to specify what types of media you want to apply certain styles to. In this lesson you’ll learn about other media types as well as what happens when you don’t specify a media type.
+
+```
+
+```
