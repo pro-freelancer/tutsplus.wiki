@@ -30,3 +30,14 @@ As we discovered in the previous lesson, you can use media queries to specify wh
 ```
 
 ```
+
+#Max-Width Media Queries
+One of the most common uses of media queries involves changing the layout and positioning of content based on browser width. In this lesson you’ll learn how to use media queries to achieve this.
+
+```
+@media (max-width: 960px) {
+    .container {
+        background-color: red;
+    }
+}
+```
