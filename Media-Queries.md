@@ -42,7 +42,17 @@ One of the most common uses of media queries involves changing the layout and po
 }
 @media (max-width: 960px) {
     .container {
-        background-color: red;
+        width: auto;
+        max-width: 800px;
+    }
+    .main-content {
+        width: 67%;
+    }
+    .sidebar {
+        width: 33%;
+    }
+    .advertisement img {
+        width: 100%;
     }
 }
 ```
