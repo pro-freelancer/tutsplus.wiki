@@ -12,3 +12,11 @@ code to be use:
 
 
 ```
+
+A polyfill, or polyfiller, is a piece of code (or plugin) that provides the technology that you, the developer, expect the browser to provide natively. Flattening the API landscape if you will.
+
+https://remysharp.com/2010/10/08/what-is-a-polyfill
+
+http://scottjehl.github.io/picturefill/
+
+picturefill is a polyfill for no supported browser of picture element.
